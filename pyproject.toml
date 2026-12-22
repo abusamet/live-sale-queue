@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "live-sale-queue"
+version = "0.1.0"
+description = "Fair first-come-first-served allocation of Facebook-Live code claims for Bangladesh F-commerce: Bangla/Banglish parsing, waitlist promotion, hold expiry, buyer baskets, EN/BN drafts."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh","f-commerce","facebook-live","live-commerce","cod","ecommerce"]
+
+[project.scripts]
+live-sale-queue = "live_sale_queue.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

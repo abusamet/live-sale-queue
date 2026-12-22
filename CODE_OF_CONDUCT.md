@@ -1,0 +1,1 @@
+# Code of Conduct\n\nBe respectful and constructive. Harassment, spam, and sharing other people's personal data are not tolerated in issues, PRs, or discussions. Maintainers may remove content that breaks these rules.\n

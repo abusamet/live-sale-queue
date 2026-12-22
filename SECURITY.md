@@ -1,0 +1,1 @@
+# Security\n\nThis tool is offline and makes no network calls. Never commit real buyer names, phone numbers, addresses, or `.env` files — sample data must be fictional. Report security issues privately to the maintainer via GitHub.\n

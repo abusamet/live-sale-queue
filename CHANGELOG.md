@@ -1,0 +1,1 @@
+# Changelog\n\n## v0.1.0 — 2026-12-22\n- First release: Bangla/Banglish/English live-claim parsing, FIFO allocation, partial allocation, waitlist promotion on cancel/expiry, hold expiry, buyer baskets with delivery totals, EN/BN drafts, JSON + allocations CSV, strict exit.\n

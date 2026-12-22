@@ -1,0 +1,1 @@
+# Contributing\n\nThanks for helping live sellers run fair queues. Open an issue first for new parsing rules (include the exact comment text, with names/numbers removed). Keep the zero-dependency rule, add a test for every rule, and run `PYTHONPATH=src python -m unittest discover -s tests -v` before a PR.\n
