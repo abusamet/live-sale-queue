@@ -1,0 +1,1 @@
+---\nname: Feature request\nabout: Suggest a live-selling rule or report\n---\n\nProblem:\n\nProposed behaviour:\n\nExample comments (fictional data only):\n

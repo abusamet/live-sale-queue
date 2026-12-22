@@ -1,0 +1,1 @@
+---\nname: Bug report\nabout: A claim was parsed or allocated wrongly\n---\n\nCatalog rows:\n\nComment rows (remove real names/numbers):\n\nExpected:\n\nActual:\n
