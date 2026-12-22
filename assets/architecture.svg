@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<rect width="1200" height="360" fill="#0a1628"/>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#ffffff" text-anchor="middle">
+<rect x="30" y="130" width="200" height="100" rx="14" fill="#12294d" stroke="#c9a227"/>
+<text x="130" y="172">Catalog CSV</text><text x="130" y="200" font-size="15" fill="#b8c6dd">code price size stock</text>
+<rect x="290" y="130" width="200" height="100" rx="14" fill="#12294d" stroke="#c9a227"/>
+<text x="390" y="172">Comment CSV</text><text x="390" y="200" font-size="15" fill="#b8c6dd">time buyer comment</text>
+<rect x="550" y="130" width="230" height="100" rx="14" fill="#12294d" stroke="#c9a227"/>
+<text x="665" y="165">Parse + FIFO allocate</text><text x="665" y="193" font-size="15" fill="#b8c6dd">claim / cancel / question</text><text x="665" y="215" font-size="15" fill="#b8c6dd">waitlist + hold expiry</text>
+<rect x="840" y="60" width="320" height="90" rx="14" fill="#12294d" stroke="#c9a227"/>
+<text x="1000" y="98">Buyer baskets + totals</text><text x="1000" y="126" font-size="15" fill="#b8c6dd">EN / BN confirmation drafts</text>
+<rect x="840" y="210" width="320" height="90" rx="14" fill="#12294d" stroke="#c9a227"/>
+<text x="1000" y="248">Waitlist / action list</text><text x="1000" y="276" font-size="15" fill="#b8c6dd">JSON + allocations CSV</text>
+<g stroke="#c9a227" stroke-width="3" fill="none">
+<path d="M230 180 H290"/><path d="M490 180 H550"/>
+<path d="M780 160 C 810 140, 810 120, 840 115"/>
+<path d="M780 205 C 810 225, 810 245, 840 252"/>
+</g></g>
+<text x="600" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">live-sale-queue architecture</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1628"/><stop offset="1" stop-color="#12294d"/></linearGradient></defs>
+<rect width="1200" height="320" fill="url(#g)"/>
+<circle cx="1050" cy="70" r="130" fill="none" stroke="#c9a227" stroke-opacity="0.35" stroke-width="2"/>
+<circle cx="1050" cy="70" r="85" fill="none" stroke="#c9a227" stroke-opacity="0.5" stroke-width="2"/>
+<text x="70" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">live-sale-queue</text>
+<text x="72" y="175" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#c9a227">Fair first-come-first-served allocation for Facebook-Live selling</text>
+<text x="72" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#b8c6dd">Bangla / Banglish / English code claims - waitlist promotion - hold expiry - buyer baskets</text>
+<text x="72" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#7f93b3">Bangladesh F-commerce - offline - zero dependencies - MIT</text>
+</svg>
